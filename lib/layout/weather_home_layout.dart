@@ -19,6 +19,7 @@ class WeatherHomeLayout extends StatelessWidget {
         var cubit = WeatherAppCubit.get(context);
         return Scaffold(
           appBar: cubit.appBars[cubit.currentIndex],
+
           bottomNavigationBar: CurvedNavigationBar(
             items: const [
               Icon(

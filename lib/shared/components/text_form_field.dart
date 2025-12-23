@@ -70,6 +70,7 @@ class DefaultTextFormField extends StatelessWidget {
             focusedBorder: OutlineInputBorder(
                 borderSide: BorderSide(color: Colors.blue),
                 borderRadius: BorderRadius.circular(10.0)),
+
             contentPadding: contentPadding == true
                 ? const EdgeInsets.symmetric(horizontal: 20.0)
                 : null,
